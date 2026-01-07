@@ -1,0 +1,87 @@
+
+div {
+    background-color: #ffffff;
+}
+
+ul {
+    background-color: #eaeaea;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+
+input {
+    color: blue;
+}
+
+button {
+    
+    background-color: #333;
+    color: yellow;
+
+}
+
+p{
+    background-color: black;
+     font-size: 16px;
+    line-height: 1.6;
+}
+
+.box {
+    background-color: #ffffff;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+#firstheading {
+    color: darkgreen;
+    text-transform: uppercase;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+div p {
+    color: darkblue;
+    font-weight: bold;
+}
+
+ul > li {
+    color: green;
+    list-style-type: square;
+}
+
+h2 + p {
+    background-color: #ffffcc;
+    padding: 5px;
+}
+
+h3 ~ p {
+    background-color: #e0f7fa;
+    padding: 5px;
+}
+
+h1 {
+    color: blue;
+}
+
+div {
+    border: 2px solid #ff6600;
+}
+
+ul > li {
+    background-color: rgb(200, 230, 201);
+}
+
+h3 ~ p {
+    background-color: rgba(255, 255, 0, 0.4);
+}
+
+button {
+    background-color: hsl(120, 60%, 45%);
+    color: white;
+}
